@@ -8,8 +8,8 @@ A [Cookiecutter] template to start a fresh [Kirby] site with a [public folder se
 
 * A fresh, git(Hub)-ready plainkit Kirby site
 * The site title is already set up
-* Run it locally out of the box with [Valet] or with `composer start`
-* Media is stored folder is located in `storage/media` folder and symlinked to `public/media`
+* Run it locally out of the box with [Laravel Valet] or with `composer start`
+* Media is stored in `storage/media` and symlinked to `public/media`
 
 ## Using this cookiecutter
 
